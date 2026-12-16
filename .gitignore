@@ -1,0 +1,17 @@
+# Keil build output and local debugger settings
+/MDK-ARM/rescue_car/
+/MDK-ARM/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.lst
+*.scvd
+*.base@*
+
+# Local copies and empty placeholder (the project uses Core/Inc/motor.h)
+/MDK-ARM/motor.h
+/Core/Src/main_backup_0731.c
+*.bak
+*.bak[0-9]*
+~$*
+Thumbs.db
+.DS_Store
